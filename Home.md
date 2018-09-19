@@ -3,7 +3,7 @@ Welcome to the svg-iconset wiki!
 ### Default SVGO Configuration
 ```javascript
 {
-removeDoctype: true,
+  removeDoctype: true,
   removeXMLProcInst: true,
   removeComments: true,
   removeMetadata: true,
